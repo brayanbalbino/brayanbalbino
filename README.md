@@ -3,8 +3,6 @@
 - 📚 Graduando em Desenvolvimento Full Stack pela Estácio
 - 🧑‍💻 Mundo 1 - Estudando Python
 
-![Banb GitHub stats](https://github-readme-stats.vercel.app/api?username=brayanbalbino&show_icons=true&theme=panda)
-
 #### Tecnologias aprendidas:
 <div style="display: inline_block"><br/>
   <img align="center" alt="banb-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
