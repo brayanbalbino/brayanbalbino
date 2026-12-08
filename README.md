@@ -6,11 +6,7 @@ Construindo projetos para aprender na prática e evoluir como desenvolvedor.
 
 ## O que estou estudando
 
-- <img align="center" alt="Python" height="20" width="20" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"> Python
-- <img align="center" alt="Java" height="20" width="20" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg"> Java e programação orientada a objetos
-- <img align="center" alt="C" height="20" width="20" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg"> C
-- <img align="center" alt="HTML" height="20" width="20" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg"> HTML
-- 🗄️ Banco de dados e SQL
+<img align="center" alt="Python" title="Python" height="32" width="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"> <img align="center" alt="Java" title="Java" height="32" width="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg"> <img align="center" alt="C" title="C" height="32" width="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg"> <img align="center" alt="HTML" title="HTML" height="32" width="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg"> 🗄️
 
 ## Projetos em destaque
 
