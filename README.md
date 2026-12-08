@@ -1,6 +1,6 @@
 # Olá, eu sou o Brayan Balbino 👋
 
-🎓 Estudante de Ciências da Computação na Wyden, indo para o segundo semestre.
+🎓 Graduando em Ciências da Computação - Wyden - 2° semestre
 
 Construindo projetos para aprender na prática e evoluir como desenvolvedor.
 
