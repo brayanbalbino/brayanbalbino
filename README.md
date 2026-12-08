@@ -1,6 +1,8 @@
 # Olá, eu sou o Brayan Balbino 👋
 
-Estudante de programação, construindo projetos para aprender na prática e evoluir como desenvolvedor.
+🎓 Estudante de Ciências da Computação na Wyden, indo para o segundo semestre.
+
+Construindo projetos para aprender na prática e evoluir como desenvolvedor.
 
 ## O que estou estudando
 
