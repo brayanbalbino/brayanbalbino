@@ -4,11 +4,11 @@ Estudante de programação, construindo projetos para aprender na prática e evo
 
 ## O que estou estudando
 
-- Python
-- Java e programação orientada a objetos
-- C
-- HTML
-- Banco de dados e SQL
+- <img align="center" alt="Python" height="20" width="20" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"> Python
+- <img align="center" alt="Java" height="20" width="20" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg"> Java e programação orientada a objetos
+- <img align="center" alt="C" height="20" width="20" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg"> C
+- <img align="center" alt="HTML" height="20" width="20" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg"> HTML
+- 🗄️ Banco de dados e SQL
 
 ## Projetos em destaque
 
