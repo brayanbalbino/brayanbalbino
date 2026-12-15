@@ -2,6 +2,8 @@
 
 🎓 Graduando em Ciências da Computação - Wyden - 2° semestre
 
+💼 BB Soluções Tech
+
 Construindo projetos para aprender na prática e evoluir como desenvolvedor.
 
 ## O que estou estudando
